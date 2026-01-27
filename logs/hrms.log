@@ -1,0 +1,920 @@
+2026-01-08 17:46:33,975 ERROR: Missing env vars: FLASK_SECRET_KEY
+2026-01-08 17:47:32,491 ERROR: Missing env vars: FLASK_SECRET_KEY
+2026-01-08 18:10:42,160 INFO: Scheduler started
+2026-01-08 18:15:32,138 INFO: APScheduler shut down gracefully
+2026-01-08 18:16:06,155 INFO: Scheduler started
+2026-01-08 18:40:41,969 INFO: Scheduler started
+2026-01-08 18:40:46,608 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f5f7b1922sm8049693a91.4 - gsmtp')
+2026-01-08 18:40:46,610 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 652675
+2026-01-08 18:41:21,727 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 18:41:21,793 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 18:41:21,843 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 18:41:21,920 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 18:41:21,928 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 18:41:21,963 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 18:41:22,779 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 18:41:42,021 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f5fa78f4asm8003014a91.3 - gsmtp')
+2026-01-08 18:41:42,022 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 813302
+2026-01-08 18:41:50,796 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:41:50,848 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:41:51,043 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:41:51,170 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:41:51,210 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:41:51,218 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:41:51,279 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:42:01,364 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:42:01,386 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:42:03,987 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:42:04,089 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:42:04,219 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:42:04,262 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:42:04,421 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:42:04,434 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:42:04,520 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:49:50,050 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:49:50,116 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:49:50,298 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:49:50,488 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:49:50,525 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:49:50,540 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:49:50,650 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:51:14,921 INFO: APScheduler shut down gracefully
+2026-01-08 18:51:30,345 INFO: Scheduler started
+2026-01-08 18:51:41,878 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:51:41,897 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:51:42,044 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:51:42,112 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:51:42,221 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:51:42,277 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:51:42,309 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:52:01,041 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:52:01,054 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:52:01,188 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:52:01,221 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 18:52:01,424 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:52:01,474 DEBUG: User 554260 requesting holiday list.
+2026-01-08 18:52:01,605 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:00:27,375 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819baa195fasm7796637b3a.1 - gsmtp')
+2026-01-08 19:00:27,625 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 803320
+2026-01-08 19:00:49,877 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:00:49,988 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:00:50,003 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:00:50,073 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:00:50,089 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:00:50,131 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:00:50,900 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:07,736 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:01:07,769 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:01:23,859 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:23,870 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:01:24,499 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:01:24,519 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:24,625 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:24,761 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:24,875 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:40,098 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cc9e7e824sm8090410a12.30 - gsmtp')
+2026-01-08 19:01:40,100 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 921440
+2026-01-08 19:01:59,517 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:59,522 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:01:59,604 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:59,689 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:01:59,721 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:01:59,828 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:02:00,159 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:02:23,573 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:02:23,577 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:02:23,663 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:02:23,724 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 19:02:23,750 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:02:23,789 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:02:23,804 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 19:14:51,342 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cc8d2932bsm8417867a12.21 - gsmtp')
+2026-01-08 19:14:51,344 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 153615
+2026-01-08 19:15:24,412 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:15:24,432 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 19:15:24,540 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:15:24,583 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 19:15:24,666 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:15:24,700 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:15:24,792 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:16:41,028 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f5fb75902sm8000161a91.16 - gsmtp')
+2026-01-08 19:16:41,030 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 577371
+2026-01-08 19:16:49,316 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:16:49,330 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 19:16:49,422 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:16:49,547 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 19:16:49,649 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:16:49,700 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:16:49,811 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:23:45,730 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:23:45,778 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 19:23:45,835 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:23:45,873 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-08 19:23:45,980 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:23:46,109 DEBUG: User 554260 requesting holiday list.
+2026-01-08 19:23:46,113 DEBUG: User 554260 requesting holiday list.
+2026-01-08 21:01:53,817 INFO: Scheduler started
+2026-01-08 21:01:58,820 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81dc51581e0sm289067b3a.58 - gsmtp')
+2026-01-08 21:01:58,822 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 325355
+2026-01-08 21:02:53,843 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 21:02:53,864 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 21:02:53,925 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 21:02:53,958 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-08 21:02:53,994 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 21:02:54,038 DEBUG: User EMP001 requesting holiday list.
+2026-01-08 21:02:54,504 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 14:44:02,013 INFO: Scheduler started
+2026-01-09 15:01:00,897 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c4796asm101786265ad.34 - gsmtp')
+2026-01-09 15:01:00,927 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 293531
+2026-01-09 15:01:37,471 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:01:37,485 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:01:37,628 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:01:37,725 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:01:37,757 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:01:38,076 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:01:38,088 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:13:35,768 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:13:35,791 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:13:35,848 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:13:35,887 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:13:35,910 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:13:35,945 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:13:36,817 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:31:17,858 INFO: Scheduler started
+2026-01-09 15:31:47,877 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:31:47,896 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:31:47,940 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:31:47,970 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:31:47,980 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:31:48,007 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:31:48,433 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:33:39,295 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f6b8901efsm3181237a91.3 - gsmtp')
+2026-01-09 15:33:39,296 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 843870
+2026-01-09 15:33:58,428 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:33:58,452 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:33:58,510 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:33:58,549 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:33:58,580 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:33:58,615 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:33:59,317 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:35:27,526 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81c96d762f8sm4679214b3a.64 - gsmtp')
+2026-01-09 15:35:27,528 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 707289
+2026-01-09 15:35:45,165 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:35:45,205 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:35:45,558 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:35:45,795 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:35:45,808 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:35:45,910 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:35:45,942 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:19,262 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd2ac2sm102334115ad.90 - gsmtp')
+2026-01-09 15:36:19,262 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 949447
+2026-01-09 15:36:33,820 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:33,874 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:36:34,153 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:34,421 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:36:34,498 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:34,581 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:34,650 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:47,204 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:47,370 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:36:47,520 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:47,788 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:47,802 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:36:47,843 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:36:47,981 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:37:57,498 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819baa195e4sm9964486b3a.3 - gsmtp')
+2026-01-09 15:37:57,499 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 193408
+2026-01-09 15:38:13,450 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:38:13,872 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:38:14,115 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:38:14,380 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:38:14,692 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:38:14,774 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:38:15,090 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:40:28,051 INFO: APScheduler shut down gracefully
+2026-01-09 15:40:51,337 INFO: Scheduler started
+2026-01-09 15:43:22,583 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cb2c5bsm103226965ad.58 - gsmtp')
+2026-01-09 15:43:22,592 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 798706
+2026-01-09 15:43:39,978 DEBUG: Actor emp_id: 554260
+2026-01-09 15:43:40,302 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:43:40,368 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:43:40,591 DEBUG: Actor emp_id: 554260
+2026-01-09 15:43:40,648 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:43:40,775 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:43:40,941 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:43:40,979 DEBUG: Actor emp_id: 554260
+2026-01-09 15:43:41,153 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:43:41,283 DEBUG: Actor emp_id: 554260
+2026-01-09 15:43:41,615 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:43:41,633 DEBUG: Actor emp_id: 554260
+2026-01-09 15:43:41,825 DEBUG: Actor emp_id: 554260
+2026-01-09 15:44:24,764 DEBUG: Actor emp_id: 554260
+2026-01-09 15:44:25,082 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:44:25,141 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:44:25,329 DEBUG: Actor emp_id: 554260
+2026-01-09 15:44:25,647 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:44:25,716 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:44:26,135 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:44:26,165 DEBUG: Actor emp_id: 554260
+2026-01-09 15:44:26,277 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:44:26,414 DEBUG: Actor emp_id: 554260
+2026-01-09 15:44:26,444 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:45:53,725 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:53,827 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:53,907 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:53,979 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:53,986 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,023 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,059 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,115 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,165 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,220 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,262 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,322 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,359 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,413 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,455 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,517 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,556 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:54,797 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:58,122 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:58,248 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:58,292 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:45:58,318 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:45:58,390 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:58,408 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:45:58,510 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 15:45:58,528 DEBUG: Actor emp_id: 554260
+2026-01-09 15:45:58,539 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:45:58,557 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:45:58,590 DEBUG: User 554260 requesting holiday list.
+2026-01-09 15:47:25,151 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cbfe1ca23sm10077511a12.12 - gsmtp')
+2026-01-09 15:47:25,152 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 612089
+2026-01-09 15:47:39,834 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:47:40,042 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:47:40,065 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:47:40,090 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:47:40,199 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:47:40,240 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:47:40,254 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:47:40,356 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:47:40,386 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:47:40,393 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:47:40,409 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 15:49:03,639 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:49:03,678 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:49:03,691 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:03,717 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:03,905 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:03,960 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:23,124 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:49:23,162 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 15:49:23,174 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:23,198 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:23,340 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:49:23,382 DEBUG: Actor emp_id: EMP001
+2026-01-09 15:50:14,008 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819c52f90c0sm10014598b3a.41 - gsmtp')
+2026-01-09 15:50:14,010 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 963447
+2026-01-09 15:50:51,384 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd3284sm103213465ad.91 - gsmtp')
+2026-01-09 15:50:51,386 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 882161
+2026-01-09 15:51:57,124 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cb2d6csm102951935ad.64 - gsmtp')
+2026-01-09 15:51:57,126 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 566488
+2026-01-09 15:52:44,946 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cb2f8asm103113505ad.57 - gsmtp')
+2026-01-09 15:52:44,947 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 847546
+2026-01-09 15:55:27,254 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81d7d2cb2b5sm3114848b3a.43 - gsmtp')
+2026-01-09 15:55:27,255 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 780333
+2026-01-09 15:56:18,568 ERROR: Network error sending OTP email to mnarasimharao211@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f5fb64d7asm10121246a91.11 - gsmtp')
+2026-01-09 15:56:18,570 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 847883
+2026-01-09 15:57:10,573 ERROR: Network error sending OTP email to mnarasimharao211@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819c59e8010sm10252675b3a.52 - gsmtp')
+2026-01-09 15:57:10,575 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 222990
+2026-01-09 15:57:23,396 DEBUG: Actor emp_id: EMP009
+2026-01-09 15:57:23,512 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 15:57:23,527 DEBUG: Actor emp_id: EMP009
+2026-01-09 15:57:23,621 DEBUG: Fetching details for logged-in emp_id: EMP009
+2026-01-09 15:57:23,724 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 15:57:23,735 DEBUG: Actor emp_id: EMP009
+2026-01-09 15:57:23,764 DEBUG: Fetching details for logged-in emp_id: EMP009
+2026-01-09 15:57:23,809 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 15:57:23,820 DEBUG: Actor emp_id: EMP009
+2026-01-09 15:57:23,858 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 15:57:24,617 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:01:03,884 INFO: APScheduler shut down gracefully
+2026-01-09 16:01:32,398 INFO: Scheduler started
+2026-01-09 16:01:53,773 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:01:53,951 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:01:54,042 DEBUG: Fetching details for logged-in emp_id: EMP009
+2026-01-09 16:01:54,045 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:01:54,090 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:01:54,150 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:01:54,170 DEBUG: Fetching details for logged-in emp_id: EMP009
+2026-01-09 16:01:54,218 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:01:54,287 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:01:54,324 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:01:54,725 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:02:05,156 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:02:05,318 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:02:05,337 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:02:05,358 DEBUG: Fetching details for logged-in emp_id: EMP009
+2026-01-09 16:02:05,443 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:02:05,471 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:02:05,544 DEBUG: Fetching details for logged-in emp_id: EMP009
+2026-01-09 16:02:05,572 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:02:05,578 DEBUG: Actor emp_id: EMP009
+2026-01-09 16:02:05,633 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:02:05,669 DEBUG: User EMP009 requesting holiday list.
+2026-01-09 16:03:31,098 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819c59e9d42sm9944597b3a.51 - gsmtp')
+2026-01-09 16:03:31,099 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 386810
+2026-01-09 16:08:38,904 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cbfe1ca23sm10143114a12.12 - gsmtp')
+2026-01-09 16:08:38,906 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 405503
+2026-01-09 16:09:20,273 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81c4905ca83sm5457956b3a.38 - gsmtp')
+2026-01-09 16:09:20,275 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 111759
+2026-01-09 16:10:49,362 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819c5adf1cfsm9977426b3a.57 - gsmtp')
+2026-01-09 16:10:49,363 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 543538
+2026-01-09 16:11:10,746 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:11:10,940 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:11:10,951 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:11:11,010 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:11:11,169 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:11:11,184 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:11:11,211 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:11:11,259 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:11:11,264 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:11:11,308 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:11:11,874 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:12:12,715 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-819bafe9b8dsm10053617b3a.22 - gsmtp')
+2026-01-09 16:12:12,717 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 729102
+2026-01-09 16:12:24,938 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:12:25,075 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:12:25,081 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:12:25,089 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:12:25,161 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:12:25,186 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:12:25,292 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:12:25,308 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:12:25,334 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:12:25,555 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:12:25,694 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:12:39,551 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:12:39,597 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:15:48,034 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:15:48,367 DEBUG: Generated unique username: leelakrishnal
+2026-01-09 16:15:49,612 INFO: Inserted into Employee table, new_employee_id: Emp0013
+2026-01-09 16:15:49,615 INFO: Inserted into user table for emp_id: Emp0013
+2026-01-09 16:15:53,285 ERROR: Welcome email failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd4654sm103633255ad.97 - gsmtp')
+2026-01-09 16:15:57,893 ERROR: Welcome email failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd2953sm101618595ad.86 - gsmtp')
+2026-01-09 16:16:03,017 ERROR: Welcome email failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81c50edfebfsm5562413b3a.39 - gsmtp')
+2026-01-09 16:16:03,020 ERROR: Failed to send welcome email to krishnalanka004@gmail.com: RetryError[<Future at 0x1f7495b4910 state=finished raised SMTPAuthenticationError>]
+2026-01-09 16:16:43,769 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:16:43,807 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:16:48,213 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:16:48,280 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:16:48,286 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:16:48,290 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:16:48,361 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:16:48,437 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:16:48,494 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:16:48,556 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:16:48,590 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:16:48,852 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:16:48,922 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:01,576 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:01,696 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:01,704 DEBUG: Actor emp_id: EMP001 from 127.0.0.1
+2026-01-09 16:17:01,713 DEBUG: Actor emp_id: EMP001 from 127.0.0.1
+2026-01-09 16:17:01,731 DEBUG: Actor emp_id: EMP001 from 127.0.0.1
+2026-01-09 16:17:01,795 ERROR: Database error: (1146, "Table 'hrms3.jd' doesn't exist")
+Traceback (most recent call last):
+  File "C:\Users\hello\Desktop\HRMS\Backend\pythonNew\recruitment.py", line 708, in job_roles
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        SELECT job_id, role_name, job_name, job_description, required_skills, company_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            experience, start_date, hiring_manager, created_by, current_status
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        FROM JD
+        ^^^^^^^
+    """)
+    ^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 822, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.ProgrammingError: (1146, "Table 'hrms3.jd' doesn't exist")
+2026-01-09 16:17:01,810 ERROR: Database error: (1146, "Table 'hrms3.candidates' doesn't exist")
+Traceback (most recent call last):
+  File "C:\Users\hello\Desktop\HRMS\Backend\pythonNew\recruitment.py", line 582, in get_candidates
+    cursor.execute("SELECT id, email, phone, name, experience FROM candidates")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 822, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.ProgrammingError: (1146, "Table 'hrms3.candidates' doesn't exist")
+2026-01-09 16:17:01,813 ERROR: Database error: (1146, "Table 'hrms3.resume_review' doesn't exist")
+Traceback (most recent call last):
+  File "C:\Users\hello\Desktop\HRMS\Backend\pythonNew\recruitment.py", line 660, in get_resume_reviews
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        SELECT rr.id, rr.email, rr.name, rr.phone, rr.rating, rr.job_id, jd.company_name, rr.notified
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        FROM resume_review rr
+        ^^^^^^^^^^^^^^^^^^^^^
+        LEFT JOIN JD jd ON rr.job_id = jd.job_id
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    """)
+    ^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 822, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.ProgrammingError: (1146, "Table 'hrms3.resume_review' doesn't exist")
+2026-01-09 16:17:02,197 DEBUG: Database connection closed successfully for /api/job_roles
+2026-01-09 16:17:02,199 DEBUG: Database connection closed successfully for /api/candidates
+2026-01-09 16:17:02,205 DEBUG: Database connection closed successfully for /api/resume_review
+2026-01-09 16:17:02,228 DEBUG: Actor emp_id: EMP001 from 127.0.0.1
+2026-01-09 16:17:02,249 DEBUG: Actor emp_id: EMP001 from 127.0.0.1
+2026-01-09 16:17:02,253 DEBUG: Actor emp_id: EMP001 from 127.0.0.1
+2026-01-09 16:17:02,268 ERROR: Database error: (1146, "Table 'hrms3.jd' doesn't exist")
+Traceback (most recent call last):
+  File "C:\Users\hello\Desktop\HRMS\Backend\pythonNew\recruitment.py", line 708, in job_roles
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        SELECT job_id, role_name, job_name, job_description, required_skills, company_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            experience, start_date, hiring_manager, created_by, current_status
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        FROM JD
+        ^^^^^^^
+    """)
+    ^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 822, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.ProgrammingError: (1146, "Table 'hrms3.jd' doesn't exist")
+2026-01-09 16:17:02,280 DEBUG: Database connection closed successfully for /api/job_roles
+2026-01-09 16:17:02,282 ERROR: Database error: (1146, "Table 'hrms3.resume_review' doesn't exist")
+Traceback (most recent call last):
+  File "C:\Users\hello\Desktop\HRMS\Backend\pythonNew\recruitment.py", line 660, in get_resume_reviews
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        SELECT rr.id, rr.email, rr.name, rr.phone, rr.rating, rr.job_id, jd.company_name, rr.notified
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        FROM resume_review rr
+        ^^^^^^^^^^^^^^^^^^^^^
+        LEFT JOIN JD jd ON rr.job_id = jd.job_id
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    """)
+    ^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 822, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.ProgrammingError: (1146, "Table 'hrms3.resume_review' doesn't exist")
+2026-01-09 16:17:02,286 ERROR: Database error: (1146, "Table 'hrms3.candidates' doesn't exist")
+Traceback (most recent call last):
+  File "C:\Users\hello\Desktop\HRMS\Backend\pythonNew\recruitment.py", line 582, in get_candidates
+    cursor.execute("SELECT id, email, phone, name, experience FROM candidates")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 822, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\hello\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.ProgrammingError: (1146, "Table 'hrms3.candidates' doesn't exist")
+2026-01-09 16:17:02,298 DEBUG: Database connection closed successfully for /api/resume_review
+2026-01-09 16:17:02,300 DEBUG: Database connection closed successfully for /api/candidates
+2026-01-09 16:17:09,078 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:09,196 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:09,201 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:17:09,228 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:09,245 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:09,283 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:17:09,296 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:09,357 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:09,408 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:09,449 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:09,483 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,413 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,449 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,610 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,651 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,660 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,707 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,710 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,819 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,826 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,917 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:12,926 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,024 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,034 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,121 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,132 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,213 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,224 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,314 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,318 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:13,544 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:17,693 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:17,793 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:17,796 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:17:17,801 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:17,873 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:17,913 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:17:17,961 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:17,983 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:18,009 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:17:18,044 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:17:18,092 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:18:52,997 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f5f7c6f4dsm10423289a91.8 - gsmtp')
+2026-01-09 16:18:52,998 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 827646
+2026-01-09 16:23:55,794 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cc88fcsm102377445ad.83 - gsmtp')
+2026-01-09 16:23:55,796 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 735204
+2026-01-09 16:24:43,959 INFO: APScheduler shut down gracefully
+2026-01-09 16:25:14,172 INFO: Scheduler started
+2026-01-09 16:27:21,643 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c3a328sm101924905ad.4 - gsmtp')
+2026-01-09 16:27:21,652 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 147389
+2026-01-09 16:29:38,117 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cc8d2952csm10294422a12.17 - gsmtp')
+2026-01-09 16:29:38,134 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 125808
+2026-01-09 16:30:22,456 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cb2eabsm101206975ad.49 - gsmtp')
+2026-01-09 16:30:22,458 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 176564
+2026-01-09 16:30:40,785 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c3a328sm102020675ad.4 - gsmtp')
+2026-01-09 16:30:40,786 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 958065
+2026-01-09 16:34:20,659 INFO: APScheduler shut down gracefully
+2026-01-09 16:34:48,618 INFO: Scheduler started
+2026-01-09 16:35:07,128 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c4796asm104491715ad.34 - gsmtp')
+2026-01-09 16:35:07,130 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 309040
+2026-01-09 16:43:46,000 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c50347bc321sm8079168a12.18 - gsmtp')
+2026-01-09 16:43:46,001 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 836929
+2026-01-09 16:44:00,447 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:00,863 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:00,870 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:00,916 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:44:00,953 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:01,008 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:44:01,019 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:01,062 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:01,282 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:01,397 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:01,738 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:27,307 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:27,354 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:32,608 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:32,695 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:32,700 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:32,702 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:44:32,767 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:32,822 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-09 16:44:32,829 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:32,849 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:32,868 DEBUG: User EMP001 requesting holiday list.
+2026-01-09 16:44:32,895 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:44:32,951 DEBUG: Actor emp_id: EMP001
+2026-01-09 16:45:18,383 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cc7856sm105044275ad.68 - gsmtp')
+2026-01-09 16:45:18,383 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 307930
+2026-01-09 16:45:35,260 DEBUG: Actor emp_id: 554260
+2026-01-09 16:45:35,504 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:45:35,519 DEBUG: Actor emp_id: 554260
+2026-01-09 16:45:35,540 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 16:45:35,682 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:45:35,753 DEBUG: Actor emp_id: 554260
+2026-01-09 16:45:35,809 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 16:45:35,919 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:45:35,947 DEBUG: Actor emp_id: 554260
+2026-01-09 16:45:35,959 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:45:35,981 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:46:40,009 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd4bd8sm102321965ad.102 - gsmtp')
+2026-01-09 16:46:40,011 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 680109
+2026-01-09 16:47:15,739 DEBUG: Actor emp_id: 554260
+2026-01-09 16:47:15,931 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:47:15,945 DEBUG: Actor emp_id: 554260
+2026-01-09 16:47:15,952 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 16:47:16,089 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:47:16,153 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-09 16:47:16,269 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:47:16,333 DEBUG: Actor emp_id: 554260
+2026-01-09 16:47:16,358 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:47:16,406 DEBUG: User 554260 requesting holiday list.
+2026-01-09 16:47:16,449 DEBUG: Actor emp_id: 554260
+2026-01-09 16:48:03,482 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34f5f8afba8sm10283079a91.13 - gsmtp')
+2026-01-09 16:48:03,484 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 553239
+2026-01-09 16:48:10,947 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48931sm102141345ad.29 - gsmtp')
+2026-01-09 16:48:10,948 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 954718
+2026-01-21 18:34:03,019 INFO: Scheduler started
+2026-01-21 18:34:06,284 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81fa1291ca2sm15184133b3a.54 - gsmtp')
+2026-01-21 18:34:06,285 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 931529
+2026-01-22 10:42:52,576 INFO: Scheduler started
+2026-01-22 11:13:42,671 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-81fa12b5209sm16785593b3a.63 - gsmtp')
+2026-01-22 11:13:42,691 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 720928
+2026-01-22 11:14:21,379 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:14:21,414 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:14:21,511 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-22 11:14:21,532 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:14:21,585 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:14:21,723 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-22 11:14:21,791 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:14:21,809 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:14:21,853 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:14:22,044 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:14:22,136 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:15:10,504 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:15:10,563 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:15:18,313 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:15:18,426 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:15:18,433 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:15:18,437 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-22 11:15:18,487 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:15:18,540 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-22 11:15:18,586 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:15:18,631 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:15:18,645 DEBUG: User EMP001 requesting holiday list.
+2026-01-22 11:15:18,673 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:15:18,703 DEBUG: Actor emp_id: EMP001
+2026-01-22 11:15:30,519 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:31,900 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:33,279 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:34,678 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:36,981 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:38,685 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:39,586 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:40,967 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:42,398 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:43,775 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:46,032 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:48,235 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:50,194 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:52,218 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:54,225 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:56,217 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:15:58,215 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:00,232 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:02,214 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:04,222 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:06,221 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:08,227 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:10,213 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:12,195 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:14,204 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:16,193 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:18,237 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:20,198 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:22,202 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:24,210 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:26,207 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:28,195 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:30,223 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:32,200 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:34,209 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:36,201 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:38,197 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:40,200 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:42,209 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:43,957 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:45,346 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:46,305 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:47,675 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:49,159 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:51,828 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:54,217 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:16:56,213 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:31,624 INFO: Scheduler started
+2026-01-22 11:18:33,213 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:35,212 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:37,213 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:39,216 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:41,203 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:43,195 ERROR: Login error: 'NoneType' object is not subscriptable
+2026-01-22 11:18:45,185 INFO: APScheduler shut down gracefully
+2026-01-22 11:20:43,183 INFO: Scheduler started
+2026-01-22 11:20:46,172 ERROR: Network error sending OTP email to mani@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a7193dedacsm172255175ad.58 - gsmtp')
+2026-01-22 11:20:46,173 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 206577
+2026-01-22 11:21:09,556 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:09,678 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:09,702 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:21:09,750 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:09,828 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:09,908 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:09,927 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:21:09,950 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:09,976 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:09,987 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:10,004 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:50,322 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:21:50,345 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:21:50,359 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:50,542 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:50,569 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:50,608 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:59,102 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:59,167 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:59,185 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:21:59,251 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:59,287 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:59,412 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:21:59,419 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:59,449 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:59,469 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:21:59,521 DEBUG: Actor emp_id: 554260
+2026-01-22 11:21:59,550 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:22:09,421 DEBUG: Actor emp_id: 554260
+2026-01-22 11:22:09,484 DEBUG: Actor emp_id: 554260
+2026-01-22 11:22:27,744 DEBUG: Actor emp_id: 554260
+2026-01-22 11:22:27,903 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:22:27,913 DEBUG: Actor emp_id: 554260
+2026-01-22 11:22:27,931 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:22:28,033 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:22:28,067 DEBUG: Actor emp_id: 554260
+2026-01-22 11:22:28,142 DEBUG: Fetching details for logged-in emp_id: 554260
+2026-01-22 11:22:28,185 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:22:28,219 DEBUG: User 554260 requesting holiday list.
+2026-01-22 11:22:28,236 DEBUG: Actor emp_id: 554260
+2026-01-22 11:22:28,257 DEBUG: User 554260 requesting holiday list.
+2026-01-27 10:29:52,411 INFO: Scheduler started
+2026-01-27 10:33:02,915 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a802fada7fsm105156605ad.68 - gsmtp')
+2026-01-27 10:33:02,917 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 284413
+2026-01-27 10:34:49,274 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:34:49,377 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:34:49,430 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:34:49,444 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:34:49,514 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:34:49,541 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:34:49,611 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:34:49,685 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:34:49,690 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:34:49,934 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:34:50,018 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:43:11,428 ERROR: Network error sending OTP email to krishnalanka004@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-3536b0f203csm4009787a91.3 - gsmtp')
+2026-01-27 10:43:11,429 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 954422
+2026-01-27 10:43:33,371 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:43:33,535 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:43:33,577 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:43:33,584 DEBUG: Fetching details for logged-in emp_id: Emp0013
+2026-01-27 10:43:33,679 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:43:33,715 DEBUG: Fetching details for logged-in emp_id: Emp0013
+2026-01-27 10:43:33,752 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:43:33,855 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:43:33,917 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:43:33,957 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:43:34,225 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:01,932 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:45:02,002 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:02,016 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:45:02,053 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:02,081 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:02,105 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:02,197 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:55,861 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:45:55,943 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:55,964 DEBUG: Actor emp_id: Emp0013
+2026-01-27 10:45:55,997 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:56,033 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:56,048 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:45:56,215 DEBUG: User Emp0013 requesting holiday list.
+2026-01-27 10:46:07,976 ERROR: Network error sending OTP email to vthalapathi820@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c6366644379sm7406682a12.33 - gsmtp')
+2026-01-27 10:46:07,978 WARNING: Note: Email sending may be restricted on your hosting platform. OTP code: 145169
+2026-01-27 10:46:19,348 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:46:19,455 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:46:19,458 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:46:19,460 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:46:19,526 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:46:19,589 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:46:19,630 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:46:19,672 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:46:19,706 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:46:19,747 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:46:19,761 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:01,920 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:02,025 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:02,030 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:50:02,053 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:02,099 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:02,183 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:50:02,210 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:02,259 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:02,301 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:02,373 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:02,435 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:10,923 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:11,083 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:11,087 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:50:11,089 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:11,163 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:11,190 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:50:11,242 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:11,283 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:11,323 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:11,331 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:11,501 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:26,591 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:26,684 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:26,686 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:26,690 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:50:26,756 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:26,773 DEBUG: Fetching details for logged-in emp_id: EMP001
+2026-01-27 10:50:26,808 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:26,830 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:26,848 DEBUG: User EMP001 requesting holiday list.
+2026-01-27 10:50:26,868 DEBUG: Actor emp_id: EMP001
+2026-01-27 10:50:26,926 DEBUG: Actor emp_id: EMP001
+2026-01-27 11:16:59,917 INFO: APScheduler shut down gracefully

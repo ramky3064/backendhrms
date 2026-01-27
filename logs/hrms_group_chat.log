@@ -1,0 +1,64 @@
+2026-01-08 18:07:12,258 DEBUG: Group chat database connection established
+2026-01-08 18:07:12,286 ERROR: Required table 'group_members' does not exist
+2026-01-08 18:10:42,129 DEBUG: Group chat database connection established
+2026-01-08 18:10:42,154 INFO: Group chat module initialized (/group namespace)
+2026-01-08 18:16:05,947 DEBUG: Group chat database connection established
+2026-01-08 18:16:06,046 INFO: Group chat module initialized (/group namespace)
+2026-01-08 18:40:41,931 DEBUG: Group chat database connection established
+2026-01-08 18:40:41,964 INFO: Group chat module initialized (/group namespace)
+2026-01-08 18:51:30,319 DEBUG: Group chat database connection established
+2026-01-08 18:51:30,341 INFO: Group chat module initialized (/group namespace)
+2026-01-08 21:01:53,746 DEBUG: Group chat database connection established
+2026-01-08 21:01:53,812 INFO: Group chat module initialized (/group namespace)
+2026-01-09 14:44:01,980 DEBUG: Group chat database connection established
+2026-01-09 14:44:02,007 INFO: Group chat module initialized (/group namespace)
+2026-01-09 15:31:17,828 DEBUG: Group chat database connection established
+2026-01-09 15:31:17,852 INFO: Group chat module initialized (/group namespace)
+2026-01-09 15:40:51,296 DEBUG: Group chat database connection established
+2026-01-09 15:40:51,328 INFO: Group chat module initialized (/group namespace)
+2026-01-09 15:49:17,211 DEBUG: [Group Chat] WebSocket connection attempt: x5AKZb-up3UAX4xfAAAE
+2026-01-09 15:49:17,244 DEBUG: Group chat database connection established
+2026-01-09 15:49:17,911 DEBUG: [Group Chat] WebSocket connection attempt: jYj2Pkh-nr4MN0GLAAAH
+2026-01-09 15:49:17,929 DEBUG: Group chat database connection established
+2026-01-09 16:01:32,374 DEBUG: Group chat database connection established
+2026-01-09 16:01:32,394 INFO: Group chat module initialized (/group namespace)
+2026-01-09 16:25:14,110 DEBUG: Group chat database connection established
+2026-01-09 16:25:14,162 INFO: Group chat module initialized (/group namespace)
+2026-01-09 16:34:48,565 DEBUG: Group chat database connection established
+2026-01-09 16:34:48,608 INFO: Group chat module initialized (/group namespace)
+2026-01-21 18:34:02,996 DEBUG: Group chat database connection established
+2026-01-21 18:34:03,014 INFO: Group chat module initialized (/group namespace)
+2026-01-22 10:42:52,555 DEBUG: Group chat database connection established
+2026-01-22 10:42:52,568 INFO: Group chat module initialized (/group namespace)
+2026-01-22 11:18:31,588 DEBUG: Group chat database connection established
+2026-01-22 11:18:31,614 INFO: Group chat module initialized (/group namespace)
+2026-01-22 11:20:43,155 DEBUG: Group chat database connection established
+2026-01-22 11:20:43,178 INFO: Group chat module initialized (/group namespace)
+2026-01-27 10:29:52,367 DEBUG: Group chat database connection established
+2026-01-27 10:29:52,401 INFO: Group chat module initialized (/group namespace)
+2026-01-27 10:44:42,205 DEBUG: [Group Chat] WebSocket connection attempt: 3q5nCLo0MpvnLDFcAAAE
+2026-01-27 10:44:42,238 DEBUG: Group chat database connection established
+2026-01-27 10:44:42,773 DEBUG: [Group Chat] WebSocket connection attempt: mrMuSZ0f-8oQDbR0AAAH
+2026-01-27 10:44:42,782 DEBUG: Group chat database connection established
+2026-01-27 10:45:14,181 DEBUG: [Group Chat] WebSocket connection attempt: SDxUgHEaAMXoThQ-AAAO
+2026-01-27 10:45:14,189 DEBUG: Group chat database connection established
+2026-01-27 10:45:14,254 DEBUG: [Group Chat] WebSocket connection attempt: T43pu7yUal2Hgh-1AAAT
+2026-01-27 10:45:14,279 DEBUG: Group chat database connection established
+2026-01-27 10:45:14,322 DEBUG: [Group Chat] WebSocket connection attempt: FQTEWmdw1VgalVu_AAAV
+2026-01-27 10:45:14,329 DEBUG: Group chat database connection established
+2026-01-27 10:46:23,236 DEBUG: [Group Chat] WebSocket connection attempt: ZtCHuPrYN-BmFHyhAAAc
+2026-01-27 10:46:23,246 DEBUG: Group chat database connection established
+2026-01-27 10:46:23,314 DEBUG: [Group Chat] WebSocket connection attempt: LpeTd9DGqc6VqK3yAAAi
+2026-01-27 10:46:23,331 DEBUG: Group chat database connection established
+2026-01-27 10:46:23,336 DEBUG: [Group Chat] WebSocket connection attempt: fzxR5-__glEFN7JhAAAj
+2026-01-27 10:46:23,346 DEBUG: Group chat database connection established
+2026-01-27 10:50:08,398 DEBUG: [Group Chat] WebSocket connection attempt: iTaHv_P5A9Q8L54yAAAt
+2026-01-27 10:50:08,409 DEBUG: [Group Chat] WebSocket connection attempt: 0KrsEshEmw6o9Yb1AAAv
+2026-01-27 10:50:08,417 DEBUG: Group chat database connection established
+2026-01-27 10:50:08,421 DEBUG: Group chat database connection established
+2026-01-27 10:50:16,409 DEBUG: [Group Chat] WebSocket connection attempt: JpxtRRywmtRLHibkAAA2
+2026-01-27 10:50:16,425 DEBUG: Group chat database connection established
+2026-01-27 10:50:16,507 DEBUG: [Group Chat] WebSocket connection attempt: -BQjoCcuTYp7tbffAAA7
+2026-01-27 10:50:16,519 DEBUG: [Group Chat] WebSocket connection attempt: U-PAcp6v4zTVFc_wAAA9
+2026-01-27 10:50:16,523 DEBUG: Group chat database connection established
+2026-01-27 10:50:16,530 DEBUG: Group chat database connection established

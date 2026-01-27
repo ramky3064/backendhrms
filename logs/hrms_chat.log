@@ -1,0 +1,628 @@
+2026-01-08 17:51:07,075 DEBUG: Chat database connection established
+2026-01-08 17:51:07,275 ERROR: Required table 'messages' does not exist
+2026-01-08 17:51:07,277 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:07:12,231 DEBUG: Chat database connection established
+2026-01-08 18:07:12,252 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:07:12,253 INFO: Direct chat module initialized (/ namespace)
+2026-01-08 18:07:12,288 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:10:42,088 DEBUG: Chat database connection established
+2026-01-08 18:10:42,111 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:10:42,112 INFO: Direct chat module initialized (/ namespace)
+2026-01-08 18:10:42,153 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:16:05,766 DEBUG: Chat database connection established
+2026-01-08 18:16:05,931 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:16:05,933 INFO: Direct chat module initialized (/ namespace)
+2026-01-08 18:16:05,992 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:40:41,722 DEBUG: Chat database connection established
+2026-01-08 18:40:41,901 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:40:41,902 INFO: Direct chat module initialized (/ namespace)
+2026-01-08 18:40:41,963 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:51:30,202 DEBUG: Chat database connection established
+2026-01-08 18:51:30,312 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 18:51:30,313 INFO: Direct chat module initialized (/ namespace)
+2026-01-08 18:51:30,340 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 21:01:53,456 DEBUG: Chat database connection established
+2026-01-08 21:01:53,722 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-08 21:01:53,723 INFO: Direct chat module initialized (/ namespace)
+2026-01-08 21:01:53,811 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 14:44:01,918 DEBUG: Chat database connection established
+2026-01-09 14:44:01,968 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 14:44:01,969 INFO: Direct chat module initialized (/ namespace)
+2026-01-09 14:44:02,006 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 15:31:17,778 DEBUG: Chat database connection established
+2026-01-09 15:31:17,821 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 15:31:17,822 INFO: Direct chat module initialized (/ namespace)
+2026-01-09 15:31:17,851 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 15:40:51,250 DEBUG: Chat database connection established
+2026-01-09 15:40:51,289 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 15:40:51,290 INFO: Direct chat module initialized (/ namespace)
+2026-01-09 15:40:51,327 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 15:49:17,357 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-09 15:49:17,882 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-09 15:49:17,899 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-09 15:49:17,937 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-09 16:01:32,298 DEBUG: Chat database connection established
+2026-01-09 16:01:32,367 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 16:01:32,368 INFO: Direct chat module initialized (/ namespace)
+2026-01-09 16:01:32,394 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 16:01:40,784 DEBUG: Chat database connection established
+2026-01-09 16:01:40,803 DEBUG: Chat database connection established
+2026-01-09 16:01:40,959 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-09 16:01:40,959 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:01:43,527 DEBUG: Chat database connection established
+2026-01-09 16:01:43,530 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:01:53,750 DEBUG: Chat database connection established
+2026-01-09 16:01:53,781 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:01:53,934 DEBUG: Chat database connection established
+2026-01-09 16:01:53,956 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:02:03,778 DEBUG: Chat database connection established
+2026-01-09 16:02:03,788 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:02:05,151 DEBUG: Chat database connection established
+2026-01-09 16:02:05,161 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:02:05,230 DEBUG: Chat database connection established
+2026-01-09 16:02:05,244 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:11:10,784 DEBUG: Chat database connection established
+2026-01-09 16:11:10,835 DEBUG: Chat database connection established
+2026-01-09 16:11:10,932 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-09 16:11:10,959 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:11:11,071 DEBUG: Chat database connection established
+2026-01-09 16:11:11,104 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:11:20,871 DEBUG: Chat database connection established
+2026-01-09 16:11:20,873 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:11:30,868 DEBUG: Chat database connection established
+2026-01-09 16:11:30,871 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:11:40,869 DEBUG: Chat database connection established
+2026-01-09 16:11:40,873 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:24,960 DEBUG: Chat database connection established
+2026-01-09 16:12:24,984 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:25,073 DEBUG: Chat database connection established
+2026-01-09 16:12:25,094 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:34,970 DEBUG: Chat database connection established
+2026-01-09 16:12:34,976 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:39,555 DEBUG: Chat database connection established
+2026-01-09 16:12:39,560 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:39,601 DEBUG: Chat database connection established
+2026-01-09 16:12:39,614 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:49,622 DEBUG: Chat database connection established
+2026-01-09 16:12:49,626 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:12:59,588 DEBUG: Chat database connection established
+2026-01-09 16:12:59,590 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:13:09,634 DEBUG: Chat database connection established
+2026-01-09 16:13:09,637 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:13:19,618 DEBUG: Chat database connection established
+2026-01-09 16:13:19,621 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:13:29,597 DEBUG: Chat database connection established
+2026-01-09 16:13:29,599 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:13:39,620 DEBUG: Chat database connection established
+2026-01-09 16:13:39,623 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:13:49,630 DEBUG: Chat database connection established
+2026-01-09 16:13:49,633 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:13:59,610 DEBUG: Chat database connection established
+2026-01-09 16:13:59,614 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:14:09,617 DEBUG: Chat database connection established
+2026-01-09 16:14:09,620 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:14:19,611 DEBUG: Chat database connection established
+2026-01-09 16:14:19,615 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:14:29,608 DEBUG: Chat database connection established
+2026-01-09 16:14:29,610 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:14:39,598 DEBUG: Chat database connection established
+2026-01-09 16:14:39,603 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:14:49,614 DEBUG: Chat database connection established
+2026-01-09 16:14:49,620 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:14:59,629 DEBUG: Chat database connection established
+2026-01-09 16:14:59,634 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:15:09,605 DEBUG: Chat database connection established
+2026-01-09 16:15:09,607 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:15:19,606 DEBUG: Chat database connection established
+2026-01-09 16:15:19,610 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:15:29,609 DEBUG: Chat database connection established
+2026-01-09 16:15:29,613 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:15:39,605 DEBUG: Chat database connection established
+2026-01-09 16:15:39,609 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:15:49,587 DEBUG: Chat database connection established
+2026-01-09 16:15:49,589 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:15:59,617 DEBUG: Chat database connection established
+2026-01-09 16:15:59,621 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:10,552 DEBUG: Chat database connection established
+2026-01-09 16:16:10,556 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:20,531 DEBUG: Chat database connection established
+2026-01-09 16:16:20,534 DEBUG: Chat database connection established
+2026-01-09 16:16:20,547 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-09 16:16:20,548 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:29,615 DEBUG: Chat database connection established
+2026-01-09 16:16:29,618 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:43,782 DEBUG: Chat database connection established
+2026-01-09 16:16:43,793 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:43,828 DEBUG: Chat database connection established
+2026-01-09 16:16:43,837 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:48,221 DEBUG: Chat database connection established
+2026-01-09 16:16:48,229 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:48,287 DEBUG: Chat database connection established
+2026-01-09 16:16:48,302 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:16:58,275 DEBUG: Chat database connection established
+2026-01-09 16:16:58,279 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:01,582 DEBUG: Chat database connection established
+2026-01-09 16:17:01,587 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:01,675 DEBUG: Chat database connection established
+2026-01-09 16:17:01,690 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:09,095 DEBUG: Chat database connection established
+2026-01-09 16:17:09,114 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:09,181 DEBUG: Chat database connection established
+2026-01-09 16:17:09,197 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:12,419 DEBUG: Chat database connection established
+2026-01-09 16:17:12,422 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:12,460 DEBUG: Chat database connection established
+2026-01-09 16:17:12,463 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:17,729 DEBUG: Chat database connection established
+2026-01-09 16:17:17,736 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:17,806 DEBUG: Chat database connection established
+2026-01-09 16:17:17,858 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:28,554 DEBUG: Chat database connection established
+2026-01-09 16:17:28,559 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:38,562 DEBUG: Chat database connection established
+2026-01-09 16:17:38,566 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:17:48,543 DEBUG: Chat database connection established
+2026-01-09 16:17:48,547 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:25:14,028 DEBUG: Chat database connection established
+2026-01-09 16:25:14,085 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 16:25:14,086 INFO: Direct chat module initialized (/ namespace)
+2026-01-09 16:25:14,160 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 16:34:48,475 DEBUG: Chat database connection established
+2026-01-09 16:34:48,545 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 16:34:48,546 INFO: Direct chat module initialized (/ namespace)
+2026-01-09 16:34:48,606 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-09 16:44:00,482 DEBUG: Chat database connection established
+2026-01-09 16:44:00,520 DEBUG: Chat database connection established
+2026-01-09 16:44:00,601 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-09 16:44:00,603 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:00,905 DEBUG: Chat database connection established
+2026-01-09 16:44:00,950 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:11,252 DEBUG: Chat database connection established
+2026-01-09 16:44:11,253 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:20,840 DEBUG: Chat database connection established
+2026-01-09 16:44:20,841 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:27,343 DEBUG: Chat database connection established
+2026-01-09 16:44:27,357 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:27,407 DEBUG: Chat database connection established
+2026-01-09 16:44:27,420 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:32,620 DEBUG: Chat database connection established
+2026-01-09 16:44:32,640 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:44:32,698 DEBUG: Chat database connection established
+2026-01-09 16:44:32,712 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:45:35,329 DEBUG: Chat database connection established
+2026-01-09 16:45:35,379 DEBUG: Chat database connection established
+2026-01-09 16:45:35,403 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-09 16:45:35,414 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:45:35,477 DEBUG: Chat database connection established
+2026-01-09 16:45:35,486 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:45:45,276 DEBUG: Chat database connection established
+2026-01-09 16:45:45,280 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:45:55,263 DEBUG: Chat database connection established
+2026-01-09 16:45:55,264 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:47:15,790 DEBUG: Chat database connection established
+2026-01-09 16:47:15,826 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:47:15,925 DEBUG: Chat database connection established
+2026-01-09 16:47:15,950 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-09 16:47:25,773 DEBUG: Chat database connection established
+2026-01-09 16:47:25,774 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-21 18:34:02,811 DEBUG: Chat database connection established
+2026-01-21 18:34:02,977 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-21 18:34:02,979 INFO: Direct chat module initialized (/ namespace)
+2026-01-21 18:34:03,013 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 10:42:52,532 DEBUG: Chat database connection established
+2026-01-22 10:42:52,549 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 10:42:52,549 INFO: Direct chat module initialized (/ namespace)
+2026-01-22 10:42:52,567 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 11:14:21,391 DEBUG: Chat database connection established
+2026-01-22 11:14:21,419 DEBUG: Chat database connection established
+2026-01-22 11:14:21,694 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-22 11:14:21,703 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:14:21,792 DEBUG: Chat database connection established
+2026-01-22 11:14:21,835 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:14:31,315 DEBUG: Chat database connection established
+2026-01-22 11:14:31,319 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:14:41,307 DEBUG: Chat database connection established
+2026-01-22 11:14:41,314 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:14:51,312 DEBUG: Chat database connection established
+2026-01-22 11:14:51,317 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:15:01,303 DEBUG: Chat database connection established
+2026-01-22 11:15:01,311 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:15:10,539 DEBUG: Chat database connection established
+2026-01-22 11:15:10,552 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:15:10,604 DEBUG: Chat database connection established
+2026-01-22 11:15:10,624 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:15:18,336 DEBUG: Chat database connection established
+2026-01-22 11:15:18,349 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:15:18,418 DEBUG: Chat database connection established
+2026-01-22 11:15:18,445 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:18:31,537 DEBUG: Chat database connection established
+2026-01-22 11:18:31,559 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 11:18:31,559 INFO: Direct chat module initialized (/ namespace)
+2026-01-22 11:18:31,612 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 11:20:43,117 DEBUG: Chat database connection established
+2026-01-22 11:20:43,128 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 11:20:43,129 INFO: Direct chat module initialized (/ namespace)
+2026-01-22 11:20:43,177 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-22 11:21:09,515 DEBUG: Chat database connection established
+2026-01-22 11:21:09,537 DEBUG: Chat database connection established
+2026-01-22 11:21:09,570 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-22 11:21:09,590 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:09,669 DEBUG: Chat database connection established
+2026-01-22 11:21:09,679 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:19,522 DEBUG: Chat database connection established
+2026-01-22 11:21:19,532 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:29,526 DEBUG: Chat database connection established
+2026-01-22 11:21:29,533 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:39,548 DEBUG: Chat database connection established
+2026-01-22 11:21:39,552 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:49,566 DEBUG: Chat database connection established
+2026-01-22 11:21:49,568 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:50,553 DEBUG: Chat database connection established
+2026-01-22 11:21:50,563 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:50,594 DEBUG: Chat database connection established
+2026-01-22 11:21:50,600 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:59,008 DEBUG: Chat database connection established
+2026-01-22 11:21:59,023 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:21:59,104 DEBUG: Chat database connection established
+2026-01-22 11:21:59,115 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:08,992 DEBUG: Chat database connection established
+2026-01-22 11:22:08,999 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:09,429 DEBUG: Chat database connection established
+2026-01-22 11:22:09,434 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:09,498 DEBUG: Chat database connection established
+2026-01-22 11:22:09,511 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:19,539 DEBUG: Chat database connection established
+2026-01-22 11:22:19,542 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:27,778 DEBUG: Chat database connection established
+2026-01-22 11:22:27,796 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:27,878 DEBUG: Chat database connection established
+2026-01-22 11:22:27,892 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:37,763 DEBUG: Chat database connection established
+2026-01-22 11:22:37,771 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:47,779 DEBUG: Chat database connection established
+2026-01-22 11:22:47,789 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-22 11:22:57,757 DEBUG: Chat database connection established
+2026-01-22 11:22:57,764 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:29:52,072 DEBUG: Chat database connection established
+2026-01-27 10:29:52,347 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-27 10:29:52,348 INFO: Direct chat module initialized (/ namespace)
+2026-01-27 10:29:52,399 DEBUG: Database connection closed successfully for check_required_tables
+2026-01-27 10:34:49,330 DEBUG: Chat database connection established
+2026-01-27 10:34:49,349 DEBUG: Chat database connection established
+2026-01-27 10:34:49,568 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-27 10:34:49,577 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:34:49,668 DEBUG: Chat database connection established
+2026-01-27 10:34:49,681 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:34:59,327 DEBUG: Chat database connection established
+2026-01-27 10:34:59,331 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:35:09,345 DEBUG: Chat database connection established
+2026-01-27 10:35:09,350 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:35:19,341 DEBUG: Chat database connection established
+2026-01-27 10:35:19,343 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:35:29,326 DEBUG: Chat database connection established
+2026-01-27 10:35:29,327 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:35:39,346 DEBUG: Chat database connection established
+2026-01-27 10:35:39,348 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:35:49,325 DEBUG: Chat database connection established
+2026-01-27 10:35:49,329 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:35:59,342 DEBUG: Chat database connection established
+2026-01-27 10:35:59,345 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:36:09,328 DEBUG: Chat database connection established
+2026-01-27 10:36:09,332 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:36:19,326 DEBUG: Chat database connection established
+2026-01-27 10:36:19,331 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:36:29,908 DEBUG: Chat database connection established
+2026-01-27 10:36:29,913 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:36:39,846 DEBUG: Chat database connection established
+2026-01-27 10:36:39,848 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:36:49,889 DEBUG: Chat database connection established
+2026-01-27 10:36:49,893 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:36:59,860 DEBUG: Chat database connection established
+2026-01-27 10:36:59,861 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:37:09,848 DEBUG: Chat database connection established
+2026-01-27 10:37:09,849 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:37:19,850 DEBUG: Chat database connection established
+2026-01-27 10:37:19,852 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:37:58,856 DEBUG: Chat database connection established
+2026-01-27 10:37:58,859 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:38:58,901 DEBUG: Chat database connection established
+2026-01-27 10:38:58,907 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:39:58,856 DEBUG: Chat database connection established
+2026-01-27 10:39:58,879 DEBUG: Chat database connection established
+2026-01-27 10:39:58,898 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-27 10:39:58,900 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:40:58,900 DEBUG: Chat database connection established
+2026-01-27 10:40:58,904 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:41:28,100 DEBUG: Chat database connection established
+2026-01-27 10:41:28,103 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:41:29,314 DEBUG: Chat database connection established
+2026-01-27 10:41:29,318 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:41:39,328 DEBUG: Chat database connection established
+2026-01-27 10:41:39,333 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:41:49,335 DEBUG: Chat database connection established
+2026-01-27 10:41:49,338 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:41:59,311 DEBUG: Chat database connection established
+2026-01-27 10:41:59,314 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:42:09,328 DEBUG: Chat database connection established
+2026-01-27 10:42:09,334 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:42:23,212 DEBUG: Chat database connection established
+2026-01-27 10:42:23,219 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:42:29,331 DEBUG: Chat database connection established
+2026-01-27 10:42:29,335 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:42:39,329 DEBUG: Chat database connection established
+2026-01-27 10:42:39,333 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:42:49,325 DEBUG: Chat database connection established
+2026-01-27 10:42:49,330 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:42:59,336 DEBUG: Chat database connection established
+2026-01-27 10:42:59,340 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:43:33,381 DEBUG: Chat database connection established
+2026-01-27 10:43:33,403 DEBUG: Chat database connection established
+2026-01-27 10:43:33,442 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-27 10:43:33,453 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:43:33,542 DEBUG: Chat database connection established
+2026-01-27 10:43:33,555 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:43:43,395 DEBUG: Chat database connection established
+2026-01-27 10:43:43,397 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:43:53,417 DEBUG: Chat database connection established
+2026-01-27 10:43:53,419 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:03,431 DEBUG: Chat database connection established
+2026-01-27 10:44:03,436 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:13,407 DEBUG: Chat database connection established
+2026-01-27 10:44:13,413 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:23,429 DEBUG: Chat database connection established
+2026-01-27 10:44:23,433 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:33,430 DEBUG: Chat database connection established
+2026-01-27 10:44:33,433 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:42,134 DEBUG: Chat database connection established
+2026-01-27 10:44:42,207 INFO: Initialized data for user Emp0013
+2026-01-27 10:44:42,226 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:44:42,325 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:44:42,709 INFO: [Direct Chat] User Emp0013 joined room user:Emp0013
+2026-01-27 10:44:42,740 INFO: [Direct Chat] User Emp0013 joined room user:Emp0013
+2026-01-27 10:44:42,777 DEBUG: Chat database connection established
+2026-01-27 10:44:42,787 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:44:42,798 INFO: Initialized data for user Emp0013
+2026-01-27 10:44:42,799 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:44:47,201 DEBUG: Chat database connection established
+2026-01-27 10:44:47,204 DEBUG: Chat database connection established
+2026-01-27 10:44:47,210 DEBUG: Database connection closed successfully for /messages/EMP003/mark_read
+2026-01-27 10:44:47,224 DEBUG: Retrieved 0 messages for emp_id Emp0013 with target EMP003
+2026-01-27 10:44:47,225 DEBUG: Database connection closed successfully for /messages/EMP003
+2026-01-27 10:44:47,298 DEBUG: Chat database connection established
+2026-01-27 10:44:47,300 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:51,032 DEBUG: Chat database connection established
+2026-01-27 10:44:51,358 INFO: Message 1 sent by Emp0013 to EMP003
+2026-01-27 10:44:51,359 DEBUG: Database connection closed successfully for /messages
+2026-01-27 10:44:57,240 DEBUG: Chat database connection established
+2026-01-27 10:44:57,245 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:44:57,247 DEBUG: Chat database connection established
+2026-01-27 10:44:57,279 DEBUG: Retrieved 1 messages for emp_id Emp0013 with target EMP003
+2026-01-27 10:44:57,282 DEBUG: Database connection closed successfully for /messages/EMP003
+2026-01-27 10:44:57,378 DEBUG: Chat database connection established
+2026-01-27 10:44:57,391 INFO: Initialized data for user Emp0013
+2026-01-27 10:44:57,392 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:44:57,452 DEBUG: Chat database connection established
+2026-01-27 10:44:57,455 DEBUG: Database connection closed successfully for /messages/EMP003/mark_read
+2026-01-27 10:44:57,516 DEBUG: Chat database connection established
+2026-01-27 10:44:57,518 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:01,945 DEBUG: Chat database connection established
+2026-01-27 10:45:01,952 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:01,995 DEBUG: Chat database connection established
+2026-01-27 10:45:02,004 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:11,987 DEBUG: Chat database connection established
+2026-01-27 10:45:11,990 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:14,171 INFO: [Direct Chat] User Emp0013 joined room user:Emp0013
+2026-01-27 10:45:14,193 INFO: [Direct Chat] User Emp0013 joined room user:Emp0013
+2026-01-27 10:45:14,198 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:45:14,222 DEBUG: Chat database connection established
+2026-01-27 10:45:14,236 INFO: Initialized data for user Emp0013
+2026-01-27 10:45:14,238 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:45:14,256 DEBUG: Chat database connection established
+2026-01-27 10:45:14,273 INFO: Initialized data for user Emp0013
+2026-01-27 10:45:14,274 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:45:14,285 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:45:14,336 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:45:14,339 INFO: [Direct Chat] User Emp0013 joined room user:Emp0013
+2026-01-27 10:45:19,137 DEBUG: Chat database connection established
+2026-01-27 10:45:19,139 DEBUG: Chat database connection established
+2026-01-27 10:45:19,144 DEBUG: Database connection closed successfully for /messages/EMP001/mark_read
+2026-01-27 10:45:19,151 DEBUG: Retrieved 0 messages for emp_id Emp0013 with target EMP001
+2026-01-27 10:45:19,154 DEBUG: Database connection closed successfully for /messages/EMP001
+2026-01-27 10:45:19,212 DEBUG: Chat database connection established
+2026-01-27 10:45:19,214 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:23,290 DEBUG: Chat database connection established
+2026-01-27 10:45:23,323 INFO: Message 2 sent by Emp0013 to EMP001
+2026-01-27 10:45:23,325 DEBUG: Database connection closed successfully for /messages
+2026-01-27 10:45:29,166 DEBUG: Chat database connection established
+2026-01-27 10:45:29,168 DEBUG: Chat database connection established
+2026-01-27 10:45:29,169 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:29,186 DEBUG: Retrieved 1 messages for emp_id Emp0013 with target EMP001
+2026-01-27 10:45:29,187 DEBUG: Database connection closed successfully for /messages/EMP001
+2026-01-27 10:45:29,256 DEBUG: Chat database connection established
+2026-01-27 10:45:29,268 INFO: Initialized data for user Emp0013
+2026-01-27 10:45:29,269 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:45:29,355 DEBUG: Chat database connection established
+2026-01-27 10:45:29,358 DEBUG: Database connection closed successfully for /messages/EMP001/mark_read
+2026-01-27 10:45:29,391 DEBUG: Chat database connection established
+2026-01-27 10:45:29,392 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:39,170 DEBUG: Chat database connection established
+2026-01-27 10:45:39,182 DEBUG: Retrieved 1 messages for emp_id Emp0013 with target EMP001
+2026-01-27 10:45:39,184 DEBUG: Database connection closed successfully for /messages/EMP001
+2026-01-27 10:45:39,364 DEBUG: Chat database connection established
+2026-01-27 10:45:39,367 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:39,492 DEBUG: Chat database connection established
+2026-01-27 10:45:39,506 INFO: Initialized data for user Emp0013
+2026-01-27 10:45:39,507 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:45:39,606 DEBUG: Chat database connection established
+2026-01-27 10:45:39,613 DEBUG: Database connection closed successfully for /messages/EMP001/mark_read
+2026-01-27 10:45:39,699 DEBUG: Chat database connection established
+2026-01-27 10:45:39,700 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:49,409 DEBUG: Chat database connection established
+2026-01-27 10:45:49,426 DEBUG: Retrieved 1 messages for emp_id Emp0013 with target EMP001
+2026-01-27 10:45:49,428 DEBUG: Database connection closed successfully for /messages/EMP001
+2026-01-27 10:45:49,640 DEBUG: Chat database connection established
+2026-01-27 10:45:49,641 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:49,720 DEBUG: Chat database connection established
+2026-01-27 10:45:49,735 INFO: Initialized data for user Emp0013
+2026-01-27 10:45:49,736 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:45:49,867 DEBUG: Chat database connection established
+2026-01-27 10:45:49,871 DEBUG: Database connection closed successfully for /messages/EMP001/mark_read
+2026-01-27 10:45:49,942 DEBUG: Chat database connection established
+2026-01-27 10:45:49,943 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:55,881 DEBUG: Chat database connection established
+2026-01-27 10:45:55,899 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:45:55,971 DEBUG: Chat database connection established
+2026-01-27 10:45:55,989 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:46:19,398 DEBUG: Chat database connection established
+2026-01-27 10:46:19,411 DEBUG: Chat database connection established
+2026-01-27 10:46:19,447 DEBUG: Database connection closed successfully for get_unread_counts
+2026-01-27 10:46:19,468 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:46:19,513 DEBUG: Chat database connection established
+2026-01-27 10:46:19,564 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:46:23,232 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:46:23,253 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:46:23,256 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:46:23,284 DEBUG: Chat database connection established
+2026-01-27 10:46:23,302 INFO: Initialized data for user EMP001
+2026-01-27 10:46:23,307 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:46:23,339 DEBUG: Chat database connection established
+2026-01-27 10:46:23,348 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:46:23,356 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:46:23,357 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:46:23,371 INFO: Initialized data for user EMP001
+2026-01-27 10:46:23,372 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:46:33,482 DEBUG: Chat database connection established
+2026-01-27 10:46:33,484 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:46:33,570 DEBUG: Chat database connection established
+2026-01-27 10:46:33,577 INFO: Initialized data for user EMP001
+2026-01-27 10:46:33,578 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:46:43,691 DEBUG: Chat database connection established
+2026-01-27 10:46:43,693 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:46:43,746 DEBUG: Chat database connection established
+2026-01-27 10:46:43,754 INFO: Initialized data for user EMP001
+2026-01-27 10:46:43,754 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:46:53,847 DEBUG: Chat database connection established
+2026-01-27 10:46:53,851 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:46:53,957 DEBUG: Chat database connection established
+2026-01-27 10:46:53,964 INFO: Initialized data for user EMP001
+2026-01-27 10:46:53,965 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:47:04,881 DEBUG: Chat database connection established
+2026-01-27 10:47:04,883 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:47:04,975 DEBUG: Chat database connection established
+2026-01-27 10:47:04,991 INFO: Initialized data for user EMP001
+2026-01-27 10:47:04,992 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:47:15,891 DEBUG: Chat database connection established
+2026-01-27 10:47:15,894 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:47:16,006 DEBUG: Chat database connection established
+2026-01-27 10:47:16,021 INFO: Initialized data for user EMP001
+2026-01-27 10:47:16,022 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:47:26,884 DEBUG: Chat database connection established
+2026-01-27 10:47:26,888 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:47:27,008 DEBUG: Chat database connection established
+2026-01-27 10:47:27,029 INFO: Initialized data for user EMP001
+2026-01-27 10:47:27,030 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:47:37,872 DEBUG: Chat database connection established
+2026-01-27 10:47:37,876 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:47:38,085 DEBUG: Chat database connection established
+2026-01-27 10:47:38,110 INFO: Initialized data for user EMP001
+2026-01-27 10:47:38,111 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:47:48,863 DEBUG: Chat database connection established
+2026-01-27 10:47:48,865 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:47:48,985 DEBUG: Chat database connection established
+2026-01-27 10:47:48,999 INFO: Initialized data for user EMP001
+2026-01-27 10:47:49,000 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:47:59,884 DEBUG: Chat database connection established
+2026-01-27 10:47:59,888 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:48:00,090 DEBUG: Chat database connection established
+2026-01-27 10:48:00,115 INFO: Initialized data for user EMP001
+2026-01-27 10:48:00,117 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:48:10,842 DEBUG: Chat database connection established
+2026-01-27 10:48:10,844 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:48:10,919 DEBUG: Chat database connection established
+2026-01-27 10:48:10,932 INFO: Initialized data for user EMP001
+2026-01-27 10:48:10,933 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:48:21,869 DEBUG: Chat database connection established
+2026-01-27 10:48:21,873 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:48:22,021 DEBUG: Chat database connection established
+2026-01-27 10:48:22,068 INFO: Initialized data for user EMP001
+2026-01-27 10:48:22,070 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:48:32,846 DEBUG: Chat database connection established
+2026-01-27 10:48:32,847 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:48:32,925 DEBUG: Chat database connection established
+2026-01-27 10:48:32,944 INFO: Initialized data for user EMP001
+2026-01-27 10:48:32,945 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:48:43,849 DEBUG: Chat database connection established
+2026-01-27 10:48:43,851 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:48:43,967 DEBUG: Chat database connection established
+2026-01-27 10:48:43,986 INFO: Initialized data for user EMP001
+2026-01-27 10:48:43,988 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:48:54,878 DEBUG: Chat database connection established
+2026-01-27 10:48:54,881 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:48:55,000 DEBUG: Chat database connection established
+2026-01-27 10:48:55,021 INFO: Initialized data for user EMP001
+2026-01-27 10:48:55,023 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:49:05,862 DEBUG: Chat database connection established
+2026-01-27 10:49:05,865 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:49:05,978 DEBUG: Chat database connection established
+2026-01-27 10:49:05,993 INFO: Initialized data for user EMP001
+2026-01-27 10:49:05,994 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:49:16,878 DEBUG: Chat database connection established
+2026-01-27 10:49:16,881 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:49:16,974 DEBUG: Chat database connection established
+2026-01-27 10:49:16,991 INFO: Initialized data for user EMP001
+2026-01-27 10:49:16,992 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:49:27,857 DEBUG: Chat database connection established
+2026-01-27 10:49:27,859 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:49:28,022 DEBUG: Chat database connection established
+2026-01-27 10:49:28,043 INFO: Initialized data for user EMP001
+2026-01-27 10:49:28,045 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:49:38,865 DEBUG: Chat database connection established
+2026-01-27 10:49:38,869 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:49:39,005 DEBUG: Chat database connection established
+2026-01-27 10:49:39,023 INFO: Initialized data for user EMP001
+2026-01-27 10:49:39,025 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:49:49,865 DEBUG: Chat database connection established
+2026-01-27 10:49:49,873 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:49:50,013 DEBUG: Chat database connection established
+2026-01-27 10:49:50,038 INFO: Initialized data for user EMP001
+2026-01-27 10:49:50,039 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:50:00,190 DEBUG: Chat database connection established
+2026-01-27 10:50:00,192 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:50:00,255 DEBUG: Chat database connection established
+2026-01-27 10:50:00,271 INFO: Initialized data for user EMP001
+2026-01-27 10:50:00,272 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:50:01,932 DEBUG: Chat database connection established
+2026-01-27 10:50:01,944 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:50:02,003 DEBUG: Chat database connection established
+2026-01-27 10:50:02,014 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:50:08,291 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:50:08,304 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:50:08,336 DEBUG: Chat database connection established
+2026-01-27 10:50:08,364 INFO: Initialized data for user EMP001
+2026-01-27 10:50:08,367 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:50:08,411 DEBUG: Chat database connection established
+2026-01-27 10:50:08,424 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:50:08,428 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:50:08,433 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:50:08,455 INFO: Initialized data for user EMP001
+2026-01-27 10:50:08,457 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:50:10,949 DEBUG: Chat database connection established
+2026-01-27 10:50:10,965 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:50:11,076 DEBUG: Chat database connection established
+2026-01-27 10:50:11,095 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:50:16,413 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:50:16,433 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:50:16,440 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:50:16,471 DEBUG: Chat database connection established
+2026-01-27 10:50:16,492 INFO: Initialized data for user EMP001
+2026-01-27 10:50:16,493 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:50:16,517 DEBUG: Chat database connection established
+2026-01-27 10:50:16,532 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:50:16,537 DEBUG: Database connection closed successfully for handle_group_connect
+2026-01-27 10:50:16,539 INFO: [Direct Chat] User EMP001 joined room user:EMP001
+2026-01-27 10:50:16,553 INFO: Initialized data for user EMP001
+2026-01-27 10:50:16,554 DEBUG: Database connection closed successfully for /initialize
+2026-01-27 10:50:26,613 DEBUG: Chat database connection established
+2026-01-27 10:50:26,621 DEBUG: Database connection closed successfully for /unread_counts
+2026-01-27 10:50:26,675 DEBUG: Chat database connection established
+2026-01-27 10:50:26,682 DEBUG: Database connection closed successfully for /unread_counts
